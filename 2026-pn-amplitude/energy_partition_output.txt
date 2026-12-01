@@ -1,0 +1,39 @@
+==========================================================================
+1. Strain energy density and the field equations it generates
+==========================================================================
+  W        = gamma*Derivative(phi(x), x)**2/2 + kappa_c*phi(x)**2 + kappa_c*phi(x)*Derivative(u(x), x) + kappa_c*Derivative(u(x), x)**2/2 + mu*Derivative(u(x), x)**2/2
+  force_u  = kappa_c*Derivative(phi(x), x) + kappa_c*Derivative(u(x), (x, 2)) + mu*Derivative(u(x), (x, 2))    [expect (mu+kappa_c) u'' + kappa_c phi']
+  force_phi= gamma*Derivative(phi(x), (x, 2)) - 2*kappa_c*phi(x) - kappa_c*Derivative(u(x), x)   [expect gamma phi'' - kappa_c u' - 2 kappa_c phi]
+
+==========================================================================
+2. Effective transverse modulus and its two limits
+==========================================================================
+  mu_eff(k)   = (gamma*k**2*kappa_c + gamma*k**2*mu + kappa_c**2 + 2*kappa_c*mu)/(gamma*k**2 + 2*kappa_c)
+  mu_eff(0)   = (kappa_c**2 + 2*kappa_c*mu)/(2*kappa_c)  ; mubar - mu_eff(0) = 0
+  mu_eff(inf) = (gamma*kappa_c + gamma*mu)/gamma  ; mutot - mu_eff(inf) = 0
+  mu_frozen   = kappa_c + mu  (equals mu_tot, as it must)
+
+==========================================================================
+3. The rotational fraction, against each reference energy
+==========================================================================
+  f_phi(k)                        = kappa_c**2/(gamma*k**2*kappa_c + gamma*k**2*mu + 2*kappa_c**2 + 2*kappa_c*mu)
+  f_phi(k) - N^2/[1+gamma k^2/2kc]= 0   <- zero means the printed k-dependence is exact
+  f_phi(0)                        = kappa_c/(2*(kappa_c + mu))
+  f_phi(0) - N^2                  = 0
+  g_c(0)                          = kappa_c/(kappa_c + 2*mu)
+  g_c(0) - N^2/(1-N^2)            = 0
+
+  N^2 = 1 - mubar/mutot ?  residual = 0
+  g_c = mutot/mubar - 1 ?  residual = 0
+
+==========================================================================
+4. Numbers at the rolling-contact operating point
+==========================================================================
+  N^2 (target)              = 0.318309886   = 1/pi
+  kappa_c / mu              = 1.751938394   = 2/(pi-2)
+  kappa_c / [2(mu+kappa_c)] = 0.318309886   = 1/pi        <- coupling number
+  kappa_c / (2 mu+kappa_c)  = 0.466942207   = 1/(pi-1)    <- g_c, not N^2
+  ratio of the two          = 1.466942207   = pi/(pi-1)
+  1 - mubar/mutot           = 0.318309886
+  mutot/mubar - 1           = 0.466942207
+  discrepancy if confused   = +46.69%

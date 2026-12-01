@@ -1,0 +1,15 @@
+# Output of certify_gaps.py, 26 November 2026 (OPENBLAS_NUM_THREADS=1; numpy 2.5.3, scipy 1.18.1).
+L(0), all five walls  (1152 orientations)
+  three lowest eigenvalues: -7.86e-15  2.29424088  2.29424088
+  threshold t = 2.2942:  ||RS - I||_F = 5.564e-14   ||B_t - RR^T||_F = 1.642e-13   ||R||_F = 175.312   ||S||_F = 442.493
+    entrywise |B_t(float) - B_t(exact)| <= diagonal 3.258e-15, off-diagonal 9.840e-16   (rational enclosure of sqrt2);  assembly bound n * max = 3.753e-12
+    bound on true ||RS - I|| = 9.922e-09   bound on true ||B_t - RR^T|| = 3.935e-09
+    sigma_min(R) >= 2.259924e-03   lambda_min(B_t) >= 5.103324e-06  (exact rational, > 0: True)
+  certified: every non-zero eigenvalue of L(0) exceeds 2.2942
+L_f, the four finite walls  (1152 orientations)
+  three lowest eigenvalues: -8.09e-16  0.48250194  0.48250194
+  threshold t = 0.48:  ||RS - I||_F = 1.028e-14   ||B_t - RR^T||_F = 1.639e-13   ||R||_F = 171.943   ||S||_F = 41.064
+    entrywise |B_t(float) - B_t(exact)| <= diagonal 1.296e-15, off-diagonal 1.600e-15   (rational enclosure of sqrt2);  assembly bound n * max = 1.844e-12
+    bound on true ||RS - I|| = 9.031e-10   bound on true ||B_t - RR^T|| = 3.783e-09
+    sigma_min(R) >= 2.435202e-02   lambda_min(B_t) >= 5.930172e-04  (exact rational, > 0: True)
+  certified: every non-zero eigenvalue of L_f exceeds 0.48

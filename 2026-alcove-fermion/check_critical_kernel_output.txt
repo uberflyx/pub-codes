@@ -1,0 +1,15 @@
+omega = [ 3.99441151  8.63864918 15.08643526 30.22162954]  sum = 57.941125496954236  2T = 57.94112549695425
+mu = -  0.000000: near-zero eigenvalues 4 (max |.| 6.1e-16), next |eigenvalue| 3.994412 ; nearest other subset sum at distance 3.994412 ; Hermiticity 7.5e-15
+mu = -  3.994412: near-zero eigenvalues 4 (max |.| 6.4e-15), next |eigenvalue| 3.994412 ; nearest other subset sum at distance 3.994412 ; Hermiticity 7.5e-15
+mu = -  8.638649: near-zero eigenvalues 4 (max |.| 1.6e-14), next |eigenvalue| 3.994412 ; nearest other subset sum at distance 3.994412 ; Hermiticity 7.5e-15
+mu = - 12.633061: near-zero eigenvalues 4 (max |.| 2.1e-14), next |eigenvalue| 2.453375 ; nearest other subset sum at distance 2.453375 ; Hermiticity 7.5e-15
+mu = - 15.086435: near-zero eigenvalues 4 (max |.| 1.0e-14), next |eigenvalue| 2.453375 ; nearest other subset sum at distance 2.453375 ; Hermiticity 7.5e-15
+mu = - 19.080847: near-zero eigenvalues 4 (max |.| 1.2e-14), next |eigenvalue| 3.994412 ; nearest other subset sum at distance 3.994412 ; Hermiticity 7.5e-15
+mu = - 23.725084: near-zero eigenvalues 4 (max |.| 2.1e-14), next |eigenvalue| 3.994412 ; nearest other subset sum at distance 3.994412 ; Hermiticity 7.5e-15
+mu = - 27.719496: near-zero eigenvalues 4 (max |.| 2.2e-14), next |eigenvalue| 2.502134 ; nearest other subset sum at distance 2.502134 ; Hermiticity 7.5e-15
+smallest 'fifth' eigenvalue over the 16 masses: 2.453375 (paper: at least 2.453)
+  p(3.994411), p(3.994412): exact signs +1, -1
+  p(8.638649), p(8.638650): exact signs -1, +1
+  p(15.086435), p(15.086436): exact signs +1, -1
+  p(30.221629), p(30.221630): exact signs -1, +1
+roots of the quoted polynomial: [ 3.99441151  8.63864918 15.08643526 30.22162954]

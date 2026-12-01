@@ -1,0 +1,16 @@
+omega_1 in (3.994411, 3.994412)
+omega_2 in (8.638649, 8.638650)
+omega_3 in (15.086435, 15.086436)
+omega_4 in (30.221629, 30.221630)
+finite-wall scalar gap > 0.48: ||R|| <= 171.942607, ||S|| <= 41.0643528
+  assembly allowance 6.85531631e-11
+  ||RS-I|| <= 2.89226556e-08, ||A-RR*|| <= 1.21172174e-07
+  positive-definiteness certificate 0.000592899743
+all-wall Gamma scalar gap > 2.2942: ||R|| <= 175.312476, ||S|| <= 442.492666
+  assembly allowance 6.85531631e-11
+  ||RS-I|| <= 3.17766781e-07, ||A-RR*|| <= 1.2596565e-07
+  positive-definiteness certificate 4.98128968e-06
+Gamma: singular gap > 5/4 on V-perp at M=3: ||R|| <= 2392.79294, ||S|| <= 4.58120692
+  assembly allowance 1.76019967e-07
+  ||RS-I|| <= 1.79494841e-07, ||A-RR*|| <= 9.39273112e-05
+  positive-definiteness certificate 0.0475535627

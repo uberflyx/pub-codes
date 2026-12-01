@@ -1,0 +1,8 @@
+Directed crossing counts per two-cell slab (both, central): [(576, 288)]
+Maximum residuals for J^2, folded form, lift, affine norm identity,
+D0 on V, D0* on V, and V isometry: [2.22044605e-16 4.44089210e-15 7.88809004e-15 1.77635684e-14
+ 3.32295647e-14 3.34901771e-14 1.33236458e-15]
+Geometric 2M eigenvalues: [ 3.99441151  8.63864918 15.08643526 30.22162954]
+Sorted singular values at Gamma and M=3 (diagnostic): [0.99441151 0.99441151 0.99441151 0.99441151 3.         3.
+ 3.         3.         4.76625678 4.76625678 4.76625678 4.76625678
+ 4.9367814  4.9367814  4.9367814  4.9367814 ]
