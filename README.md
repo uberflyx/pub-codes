@@ -23,7 +23,7 @@ M. A. Cox, *The Peierls–Nabarro amplitude as an emergent coupling constant: an
 Folder: [`2026-pn-amplitude/`](2026-pn-amplitude/)
 
 The variational Peierls–Nabarro calculation and its perturbation series, and the symbolic derivation of the transverse energy partition.
-The folder also holds the author's corrected copy of the article, with the corrections marked.
+The folder also holds the author's corrected copy of the article.
 
 ## Citing
 

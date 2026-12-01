@@ -2,7 +2,7 @@
 
 M. A. Cox, *The Peierls–Nabarro amplitude as an emergent coupling constant: an explicit evaluation for the FCC Cosserat lattice*, Annals of Physics **493**, 170613 (2026), https://doi.org/10.1016/j.aop.2026.170613.
 
-`Cox_2026_AnnPhys_corrected.pdf` is the author's corrected copy of the article: the corrections listed in the corrigendum are written in and marked in blue, neither numerical result changes, and the version of record remains the published article at the DOI above.
+`Cox_2026_AnnPhys_corrected.pdf` is the author's corrected copy of the article: the corrections listed in the corrigendum are written in, neither numerical result changes, and the version of record remains the published article at the DOI above.
 
 Each script is self-contained Python, and a saved `*_output.txt` beside it shows a full run.
 
