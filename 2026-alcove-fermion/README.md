@@ -1,6 +1,6 @@
 # Code for "A Wilson fermion on the alcoves of the F4 lattice"
 
-M. A. Cox, *A Wilson fermion on the alcoves of the F4 lattice*, submitted to *Physical Review D* (2026).
+M. A. Cox, *A Wilson fermion on the alcoves of the F4 lattice*, submitted (2026).
 
 These scripts reproduce the numbers in the paper.
 Each one is self-contained Python (3.9 or later) using numpy and scipy, plus matplotlib for the figures.
