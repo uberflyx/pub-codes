@@ -9,7 +9,7 @@ Mitchell A. Cox, School of Electrical and Information Engineering, University of
 
 ### A Wilson fermion on the alcoves of the F4 lattice
 
-M. A. Cox, *A Wilson fermion on the alcoves of the F4 lattice*, manuscript in preparation for *Physical Review D* (2026).
+M. A. Cox, *A Wilson fermion on the alcoves of the F4 lattice*, submitted to *Physical Review D* (2026).
 
 Folder: [`2026-alcove-fermion/`](2026-alcove-fermion/)
 
